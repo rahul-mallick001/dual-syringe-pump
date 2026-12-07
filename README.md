@@ -230,6 +230,7 @@ During curve execution:
    - Automatically detects Python 3.10+ — and **if Python is not installed, automatically downloads and installs Python 3.12 silently** (no admin rights required).
    - Creates an isolated `.venv` virtual environment.
    - Installs and verifies all required libraries (`fastapi`, `uvicorn`, `pyserial`, `pydantic`).
+   - Checks for the **FTDI USB-to-Serial driver** (`ftser2k.sys`) and automatically launches the bundled `drivers/CDM212364_Setup_Win_11.exe` installer if missing (or run `setup.bat --driver` to force reinstall).
    - Automatically generates a **"Dual Syringe Pump"** shortcut on your Desktop.
    - Prompts to launch the application immediately.
 
