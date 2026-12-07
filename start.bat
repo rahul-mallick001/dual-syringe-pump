@@ -22,7 +22,9 @@ if "!RUN_PYTHON!"=="" (
     echo First-time run or missing dependencies detected.
     echo Running automatic one-click setup...
     echo.
+    set "NO_LAUNCH_PROMPT=1"
     call "%~dp0setup.bat"
+    set "NO_LAUNCH_PROMPT="
     if exist ".venv\Scripts\python.exe" (
         .venv\Scripts\python.exe -c "import fastapi, uvicorn, serial, pydantic" >nul 2>nul
         if !ERRORLEVEL! EQU 0 (

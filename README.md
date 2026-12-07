@@ -218,15 +218,16 @@ During curve execution:
 
 ### Prerequisites
 
-- Python 3.10, 3.11, 3.12, 3.13, or 3.14 (download from [python.org](https://www.python.org/downloads/) with **"Add Python to PATH"** checked)
-- FTDI Virtual COM Port Driver (included in the `drivers/` folder)
+- **Windows 10 / 11**: No pre-installed Python needed! `setup.bat` and `start.bat` automatically install Python 3.12 if it is not already on your system (requires internet for first-time setup).
+- **Linux / macOS**: Python 3.10+
+- **Hardware**: FTDI Virtual COM Port Driver (included in the `drivers/` folder)
 
 ---
 
 ### Option 1: One-Click Setup & Launch (Recommended for Windows)
 
 1. **One-Click Installation**: Double-click **`setup.bat`** in the project folder.
-   - Automatically detects your Python 3 installation.
+   - Automatically detects Python 3.10+ — and **if Python is not installed, automatically downloads and installs Python 3.12 silently** (no admin rights required).
    - Creates an isolated `.venv` virtual environment.
    - Installs and verifies all required libraries (`fastapi`, `uvicorn`, `pyserial`, `pydantic`).
    - Automatically generates a **"Dual Syringe Pump"** shortcut on your Desktop.
